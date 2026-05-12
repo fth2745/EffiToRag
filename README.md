@@ -2,8 +2,6 @@
   <img src="assets/effitorag_banner.png" alt="EffiToRag Banner" width="100%"/>
 </p>
 
-<h1 align="center">🌿 EffiToRag</h1>
-
 <h3 align="center">
   <em>Perception-to-Prescription: An End-to-End Intelligent Decision Support System for Plant Disease Diagnosis and Treatment</em>
 </h3>
