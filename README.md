@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/effitorag_banner.png" alt="EffiToRag Banner" width="100%"/>
-</p>
+
 
 <h3 align="center">
   <em>Perception-to-Prescription: An End-to-End Intelligent Decision Support System for Plant Disease Diagnosis and Treatment</em>
